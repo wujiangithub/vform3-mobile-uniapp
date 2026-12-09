@@ -151,9 +151,6 @@ vmform-uniapp除了使用uniapp组件和扩展组件外，也使用了部分插�
 
 http://pay.chat.vform666.com/
 
-GitHub(私有仓库，订阅后加入)：
-
-https://github.com/vformteam/variant-form-mobile-uniapp 
 
 
 ### 感谢您的关注和使用vform系列产品！
